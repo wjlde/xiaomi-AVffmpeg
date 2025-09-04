@@ -1,0 +1,14 @@
+prefix=/home/ubuntu2204/source/ffmpeg-4.4.5/build
+exec_prefix=${prefix}
+libdir=/home/ubuntu2204/source/ffmpeg-4.4.5/build/lib
+includedir=/home/ubuntu2204/source/ffmpeg-4.4.5/build/include
+
+Name: libpostproc
+Description: FFmpeg postprocessing library
+Version: 55.9.100
+Requires: 
+Requires.private: libavutil >= 56.70.100
+Conflicts:
+Libs: -L${libdir}  -lpostproc 
+Libs.private: -lm -latomic
+Cflags: -I${includedir}

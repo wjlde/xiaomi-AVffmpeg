@@ -1,0 +1,14 @@
+prefix=/home/ubuntu2204/source/ffmpeg-4.4.5/build
+exec_prefix=${prefix}
+libdir=/home/ubuntu2204/source/ffmpeg-4.4.5/build/lib
+includedir=/home/ubuntu2204/source/ffmpeg-4.4.5/build/include
+
+Name: libavutil
+Description: FFmpeg utility library
+Version: 56.70.100
+Requires: 
+Requires.private: 
+Conflicts:
+Libs: -L${libdir}  -lavutil 
+Libs.private: -pthread -lva-drm -lva -lva-x11 -lva -lvdpau -lX11 -lm -lva -latomic -lXv -lX11 -lXext
+Cflags: -I${includedir}

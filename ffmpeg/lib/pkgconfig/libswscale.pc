@@ -1,0 +1,14 @@
+prefix=/home/ubuntu2204/source/ffmpeg-4.4.5/build
+exec_prefix=${prefix}
+libdir=/home/ubuntu2204/source/ffmpeg-4.4.5/build/lib
+includedir=/home/ubuntu2204/source/ffmpeg-4.4.5/build/include
+
+Name: libswscale
+Description: FFmpeg image rescaling library
+Version: 5.9.100
+Requires: 
+Requires.private: libavutil >= 56.70.100
+Conflicts:
+Libs: -L${libdir}  -lswscale 
+Libs.private: -lm -latomic
+Cflags: -I${includedir}

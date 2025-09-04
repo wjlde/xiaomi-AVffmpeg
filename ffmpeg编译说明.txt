@@ -1,0 +1,14 @@
+
+sudo apt install libx264-dev
+
+sudo yum install x264-devel
+
+gcc -shared -o libffmpeg.so -Wl,--whole-archive \
+    libavcodec.a libavformat.a libavutil.a \
+    libavdevice.a libavfilter.a libswresample.a libswscale.a \
+    -Wl,--no-whole-archive \
+    -Wl,-Bsymbolic -Wl,-Bdynamic \
+    -L/usr/local/lib -lx264 \
+    -lm -lz -lpthread -ldl
+
+

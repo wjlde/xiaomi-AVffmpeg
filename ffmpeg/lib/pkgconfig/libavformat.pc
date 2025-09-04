@@ -1,0 +1,14 @@
+prefix=/home/ubuntu2204/source/ffmpeg-4.4.5/build
+exec_prefix=${prefix}
+libdir=/home/ubuntu2204/source/ffmpeg-4.4.5/build/lib
+includedir=/home/ubuntu2204/source/ffmpeg-4.4.5/build/include
+
+Name: libavformat
+Description: FFmpeg container format library
+Version: 58.76.100
+Requires: 
+Requires.private: libavcodec >= 58.134.100, libswresample >= 3.9.100, libavutil >= 56.70.100
+Conflicts:
+Libs: -L${libdir}  -lavformat 
+Libs.private: -lm -latomic -lz
+Cflags: -I${includedir}
